@@ -14,7 +14,7 @@ To make our system even lighter uninstall some more spare packages:
     sudo apt-get remove --purge bluez* omxplayer avahi-daemon libx11-.* x11-common midori lxde python3 python3-minimal libraspberrypi-doc xserver.* x11.* xarchiver xauth xkb-data xinit lightdm lxde.* python-tk python3-tk scratch gtk.* libgtk.* openbox libxt.* lxpanel gnome.* libqt.* libxcb.* libxfont.* lxmenu.* gvfs.* xdg-.* desktop.* tcl.* shared-mime-info penguinspuzzle gsfonts ed mcedit vim-tiny vim-common;sudo rm -rf /usr/share/doc/* /opt/vc/src/hello_pi/hello_video/test.h264;sudo apt-get autoremove;sudo apt-get autoclean
 
 
-## Raspberry Pi's built-in Broadcom sound chip
+## Audio
 > Sometimes it is useful to disable the Raspberry Pi's built-in Broadcom sound chip before installing a new USB sound card so as to make it easier to troubleshooting the new USB sound card. _([Instructables.com](http://www.instructables.com/id/Disable-the-Built-in-Sound-Card-of-Raspberry-Pi/?ALLSTEPS))_
 
 Even if Raspberry Zero doesn't have analog 2.5" jack output Broadcom sound chip is visible by the system.
