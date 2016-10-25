@@ -9,6 +9,10 @@ Next steps are:
 My system works as OpenVPN client of my Home Network. It allows me to easily connect to car via ssh _(optional step)_
 * As Raspberry Zero has enought amont of RAM memory for our purposes I decided to [disable SWAP service](https://www.element14.com/community/thread/21377/l/how-do-i-permanently-disable-the-swap-service?displayFullThread=true) in the system to minimalize SD Card degradation _(see another useful topic [Prevent SD-Card Corruption](https://www.raspberrypi.org/forums/viewtopic.php?f=28&t=36533))_
 
+To make our system even lighter uninstall some more spare packages:
+    sudo apt-get remove --purge bluez* omxplayer avahi-daemon libx11-.* x11-common midori lxde python3 python3-minimal libraspberrypi-doc xserver.* x11.* xarchiver xauth xkb-data xinit lightdm lxde.* python-tk python3-tk scratch gtk.* libgtk.* openbox libxt.* lxpanel gnome.* libqt.* libxcb.* libxfont.* lxmenu.* gvfs.* xdg-.* desktop.* tcl.* shared-mime-info penguinspuzzle gsfonts ed mcedit vim-tiny vim-common;sudo rm -rf /usr/share/doc/* /opt/vc/src/hello_pi/hello_video/test.h264;sudo apt-get autoremove;sudo apt-get autoclean
+
+
 ## Raspberry Pi's built-in Broadcom sound chip
 > Sometimes it is useful to disable the Raspberry Pi's built-in Broadcom sound chip before installing a new USB sound card so as to make it easier to troubleshooting the new USB sound card. _([Instructables.com](http://www.instructables.com/id/Disable-the-Built-in-Sound-Card-of-Raspberry-Pi/?ALLSTEPS))_
 
