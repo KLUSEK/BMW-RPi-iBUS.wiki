@@ -75,8 +75,19 @@ Now we need to make some adjustments in PA's config files.
         .ifexists module-bluetooth-discover.so
         load-module module-bluetooth-discover
         .endif
-        Paste the following lines to the end of /etc/pulse/system.pa
 
+* Adjust options related to audio quality (for example resampling).
 
+    Here we need experiment a little bit. Because PA is pretty CPU consuming we need to find correct configuration for our setup.
+
+    In my case the best results gives me following options [/etc/pulse/daemon.conf](BMW-RPi-iBUS/etc/pulse/daemon.conf):
+
+        resample-method = src-sinc-medium-quality
+        enable-remixing = no
+        enable-lfe-remixing = no
+        default-sample-format = s16le
+        default-sample-rate = 44100
+        alternate-sample-rate = 48000
+        default-sample-channels = 2
 
 ## Bluetooth
