@@ -30,8 +30,11 @@ Now we need to blacklist right module in [/etc/modprobe.d/alsa-blacklist.conf](B
 _(Related article on [Instructables.com](http://www.instructables.com/id/Disable-the-Built-in-Sound-Card-of-Raspberry-Pi/?ALLSTEPS))_
 
 ### Set USB DAC as default
-To be sure that system will use USB DAC as default sound card edit ALSA config file:
-[/etc/asound.conf](BMW-RPi-iBUS/etc/asound.conf)
+
+Now, simply use this command to list your alsa-detected sound cards, and take note of the card number of your preferred device.
+    aplay -l
+
+Then create/edit the alsa configuration file at ~/.asoundrc, or the system wide one at [/etc/asound.conf](BMW-RPi-iBUS/etc/asound.conf), and paste these lines:
 
     pcm.!default {
 	    type hw
@@ -44,6 +47,9 @@ To be sure that system will use USB DAC as default sound card edit ALSA config f
 	    card 1
 	    device 0
     }
+
+changing card 0 to the card number of your sound device.
+Use alsamixer to double check that the default has been set correctly.
 
 _(Related article on [raspberrypi.stackexchange.com](http://raspberrypi.stackexchange.com/a/44825))_
 
