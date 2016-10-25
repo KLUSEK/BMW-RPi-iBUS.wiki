@@ -80,7 +80,7 @@ Now we need to make some adjustments in PA's config files.
 
     Here we need experiment a little bit. Because PA is pretty CPU consuming we need to find correct configuration for our setup.
 
-    In my case the best results gives me following options [/etc/pulse/daemon.conf](BMW-RPi-iBUS/etc/pulse/daemon.conf):
+    In my case the best results gives me following options in file [/etc/pulse/daemon.conf](BMW-RPi-iBUS/etc/pulse/daemon.conf):
 
         resample-method = src-sinc-medium-quality
         enable-remixing = no
