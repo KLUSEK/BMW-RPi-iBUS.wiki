@@ -20,7 +20,12 @@ To make our system even lighter uninstall some more spare packages:
 Even if Raspberry Zero doesn't have analog 2.5" jack output Broadcom sound chip is visible by the system.
 To simplify future operations on USB DAC adapter I disabled built-in chip.
 
-First step is install ALSA tools
+First step is install ALSA tools:
+
     sudo apt-get install alsa-utils
 
+Now we need to blacklist right module in [/etc/modprobe.d/alsa-blacklist.conf](BMW-RPi-iBUS/etc/modprobe.d/alsa-blacklist.conf)
 
+_(Related article on [Instructables.com](http://www.instructables.com/id/Disable-the-Built-in-Sound-Card-of-Raspberry-Pi/?ALLSTEPS))_
+
+## Bluetooth
