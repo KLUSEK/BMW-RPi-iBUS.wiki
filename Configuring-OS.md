@@ -61,7 +61,7 @@ It will be helpful in project to to "pipe" sound from bluetooth to USB DAC's ana
 
 First we need install all packages:
 
-    sudo apt-get install bluez bluez-tools pulseaudio-module-bluetooth
+    sudo apt-get install bluez bluez-tools pulseaudio pulseaudio-module-bluetooth
 
 Now we need to make some adjustments in PA's config files.
 
