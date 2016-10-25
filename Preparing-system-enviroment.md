@@ -31,19 +31,19 @@ _(Related article on [Instructables.com](http://www.instructables.com/id/Disable
 
 ### Set USB DAC as default
 To be sure that system will use USB DAC as default sound card edit ALSA config file:
-[BMW-RPi-iBUS/etc/asound.conf](/etc/asound.conf)
+[/etc/asound.conf](BMW-RPi-iBUS/etc/asound.conf)
 
-   pcm.!default {
-	type hw
-	card 1
-	device 0
-}
+    pcm.!default {
+	    type hw
+	    card 1
+	    device 0
+    }
 
-ctl.!default {
-	type hw
-	card 1
-	device 0
-}
+    ctl.!default {
+	    type hw
+	    card 1
+	    device 0
+   }
 
 _(Related article on [raspberrypi.stackexchange.com](http://raspberrypi.stackexchange.com/a/44825))_
 
