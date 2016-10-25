@@ -31,26 +31,52 @@ _(Related article on [Instructables.com](http://www.instructables.com/id/Disable
 
 ### Set USB DAC as default
 
-Now, simply use this command to list your alsa-detected sound cards, and take note of the card number of your preferred device.
-    aplay -l
+> Now, simply use this command to list your alsa-detected sound cards, and take note of the card number of your preferred device.
 
-Then create/edit the alsa configuration file at ~/.asoundrc, or the system wide one at [/etc/asound.conf](BMW-RPi-iBUS/etc/asound.conf), and paste these lines:
+>    aplay -l
 
-    pcm.!default {
-	    type hw
-	    card 1
-	    device 0
-    }
+> Then create/edit the alsa configuration file at ~/.asoundrc, or the system wide one at [/etc/asound.conf](BMW-RPi-iBUS/etc/asound.conf), and paste these lines:
 
-    ctl.!default {
-	    type hw
-	    card 1
-	    device 0
-    }
+>     pcm.!default {
+> 	    type hw
+> 	    card 1
+> 	    device 0
+>     }
 
-changing card 0 to the card number of your sound device.
-Use alsamixer to double check that the default has been set correctly.
+>     ctl.!default {
+> 	    type hw
+> 	    card 1
+> 	    device 0
+>     }
+
+> changing card 0 to the card number of your sound device.
+> Use alsamixer to double check that the default has been set correctly.
 
 _(Related article on [raspberrypi.stackexchange.com](http://raspberrypi.stackexchange.com/a/44825))_
+
+### Setup Pulse Audio
+> PulseAudio serves as a proxy to sound applications using existing kernel sound components like ALSA
+
+It will be helpful in project to to "pipe" sound from bluetooth to USB DAC's analog output.
+
+First we need install all packages:
+
+    sudo apt-get install bluez bluez-tools pulseaudio-module-bluetooth
+
+Now we need to make some adjustments in PA's config files.
+
+* Make sure that following options are enabled in file [/etc/pulse/default.pa](BMW-RPi-iBUS/etc/pulse/default.pa)
+
+        ### Automatically load driver modules for Bluetooth hardware
+        .ifexists module-bluetooth-policy.so
+        load-module module-bluetooth-policy
+        .endif
+
+        .ifexists module-bluetooth-discover.so
+        load-module module-bluetooth-discover
+        .endif
+        Paste the following lines to the end of /etc/pulse/system.pa
+
+
 
 ## Bluetooth
