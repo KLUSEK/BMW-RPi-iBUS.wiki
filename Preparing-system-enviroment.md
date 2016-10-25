@@ -15,6 +15,7 @@ To make our system even lighter uninstall some more spare packages:
 
 
 ## Audio
+### Disable Raspberry Pi's built-in sound chip
 > Sometimes it is useful to disable the Raspberry Pi's built-in Broadcom sound chip before installing a new USB sound card so as to make it easier to troubleshooting the new USB sound card. _([Instructables.com](http://www.instructables.com/id/Disable-the-Built-in-Sound-Card-of-Raspberry-Pi/?ALLSTEPS))_
 
 Even if Raspberry Zero doesn't have analog 2.5" jack output Broadcom sound chip is visible by the system.
@@ -28,6 +29,7 @@ Now we need to blacklist right module in [/etc/modprobe.d/alsa-blacklist.conf](B
 
 _(Related article on [Instructables.com](http://www.instructables.com/id/Disable-the-Built-in-Sound-Card-of-Raspberry-Pi/?ALLSTEPS))_
 
+### Set USB DAC as default
 To be sure that system will use USB DAC as default sound card set alsa config file:
 
 [BMW-RPi-iBUS/etc/asound.conf]/etc/asound.conf
