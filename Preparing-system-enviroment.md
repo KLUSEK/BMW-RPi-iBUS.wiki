@@ -20,5 +20,7 @@ To make our system even lighter uninstall some more spare packages:
 Even if Raspberry Zero doesn't have analog 2.5" jack output Broadcom sound chip is visible by the system.
 To simplify future operations on USB DAC adapter I disabled built-in chip.
 
+First step is install ALSA tools
+    sudo apt-get install alsa-utils
 
 
