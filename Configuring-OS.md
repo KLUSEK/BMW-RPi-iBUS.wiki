@@ -92,6 +92,8 @@ Now we need to make some adjustments in PA's config files.
 
     CPU usage is stable and below 75% while decoding source sampled in 44100 and quality is rather good.
 
-   If you want to get know more about resampling and other parameters I would recomend this URL: [Pulse Audio on Raspberry Pi](http://www.crazy-audio.com/2014/09/pulseaudio-on-the-raspbery-pi/)
+    If you want to get know more about resampling and other parameters I would recomend these URLs:
+    * [Pulse Audio on Raspberry Pi](http://www.crazy-audio.com/2014/09/pulseaudio-on-the-raspbery-pi/)
+    * [Pulse Audio Configuration](https://wiki.archlinux.org/index.php/PulseAudio/Configuration)
 
 ## Bluetooth
