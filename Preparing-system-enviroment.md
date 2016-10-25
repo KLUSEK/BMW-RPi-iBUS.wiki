@@ -43,7 +43,7 @@ To be sure that system will use USB DAC as default sound card edit ALSA config f
 	    type hw
 	    card 1
 	    device 0
-   }
+    }
 
 _(Related article on [raspberrypi.stackexchange.com](http://raspberrypi.stackexchange.com/a/44825))_
 
