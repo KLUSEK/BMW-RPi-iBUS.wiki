@@ -101,3 +101,4 @@ Now we need to make some adjustments in PA's config files.
 We have installed already packages called bluez & bluez-tools.
 So it's time to try communicate our system with other BT device.
 
+https://wiki.archlinux.org/index.php/bluetooth#Bluetoothctl
